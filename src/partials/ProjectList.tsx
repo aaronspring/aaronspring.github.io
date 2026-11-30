@@ -165,6 +165,10 @@ const ProjectList = () => (
             label: 'Workshop Example',
             href: 'https://lnkd.in/p/dz-t9gUa',
           },
+          {
+            label: 'Claude Certified Architect',
+            href: 'https://www.credly.com/badges/af108021-a219-4818-ad45-f87bb7e6fbe6',
+          },
         ]}
       />
       <ProjectCard
