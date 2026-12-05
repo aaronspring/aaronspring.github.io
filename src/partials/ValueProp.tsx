@@ -6,7 +6,7 @@ const valueSections = [
     role: 'Geospatial Cloud Data Engineer',
     bullets: [
       'Identify datasets for cloud-based workflows in climate risk and energy domains',
-      'Build analysis-ready, cloud-optimized (ARCO) climate datasets with inherent safety, consistency and reproducibility',
+      'Build analysis-ready, cloud-optimized (ARCO) climate datasets with Icechunk ACID transactions, so every version is consistent and reproducible',
       <>
         Build low-latency AI forecasting pipelines
         <a className="ml-4 font-medium text-cyan-400 hover:text-cyan-300" href="/proposal-nowcasting/">
@@ -63,7 +63,7 @@ const ValueProp = () => (
   <Section
     title={
       <>
-        Value <GradientText>Proposition</GradientText>
+        What I <GradientText>do</GradientText>
       </>
     }
   >
