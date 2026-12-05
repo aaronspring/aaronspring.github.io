@@ -136,6 +136,10 @@ const ProjectList = () => (
             href: 'https://www.earthmover.io/blog/making-open-source-ai-weather-forecasting-models-easy-to-run',
           },
           {
+            label: 'Earthmover webinar',
+            href: 'https://youtu.be/MK4SWY7y_E0?t=277',
+          },
+          {
             label: 'Proposal',
             href: '/proposal-nowcasting/',
           },
