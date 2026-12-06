@@ -80,7 +80,7 @@ const ProjectList = () => (
             </ul>
           </>
         }
-        win="Own the lowest-latency forecasts for a competitive edge in energy markets."
+        win="Your forecasts arrive before the competition's, which matters for intraday energy trading."
         collaboration={
           <>
             <a
@@ -149,8 +149,8 @@ const ProjectList = () => (
         id="ai-product-engineering-workshops"
         name="AI Product Engineering Workshops"
         challenge="How to use hyped AI tools as an individual, a team, or a whole company?"
-        solution="2-day hands-on workshops on working effectively with coding agents: the mechanics underneath, the role shift on top, the craft in between."
-        win="Participants confidently use coding agents like Claude Code. The way of working outlasts the tool."
+        solution="2-day hands-on workshops on working with coding agents: how the agents work, and how a developer's role changes when the agent writes most of the code."
+        win="Participants use coding agents like Claude Code in their daily work, and the habits carry over to other tools."
         img={{
           src: '/assets/images/project-agent-workshop.svg',
           alt: 'Hands-on coding agent workshop',
@@ -178,7 +178,7 @@ const ProjectList = () => (
       <ProjectCard
         id="arco-era5"
         name="ARCO ERA5"
-        challenge="Efficiently access the best up-to-date climate reanalysis."
+        challenge="Fast access to an always up-to-date ERA5 reanalysis."
         solution="Analysis-ready cloud-optimized (ARCO) ERA5 on Earthmover Arraylake, dual-chunked for map and time-series access, with Icechunk ACID transactions and an SLA on freshness updating daily."
         win="Customers can subscribe to a ready-to-use ERA5 dataset. Time-series and map queries execute in under 3 seconds."
         img={{
@@ -211,7 +211,7 @@ const ProjectList = () => (
       <ProjectCard
         id="ai-recruiting-agent"
         name="AI Recruiting Agent"
-        challenge="How to speed up the candidate review load of recruiters and hiring managers at scale?"
+        challenge="How to cut the time recruiters and hiring managers spend reviewing candidates?"
         solution="Agent narrowing 20M profiles to 1,000 via embeddings retrieval, down to ~200 prescreened by a fine-tuned LLM, ending at ~10 qualified and interested applicants per job posting."
         win="Reduced time spent on shortlisting for hiring managers to 10 minutes."
         img={{

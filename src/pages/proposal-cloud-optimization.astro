@@ -32,7 +32,7 @@ const examples = [
       { item: 'Business value (USD / month)', before: '30k', after: '90k', strong: true },
     ],
     note: 'Discuss how query time converts to business value.',
-    outro: 'Storage doubles, but time-series queries are 150x faster. Instantaneous results unlock interactive use, so the business value triples: 8k USD more storage per month buys 60k USD more value per month.',
+    outro: 'Storage doubles, but time-series queries are 150x faster. Queries become fast enough for interactive use, so the business value triples: 8k USD more storage per month buys 60k USD more value per month.',
   },
 ];
 
@@ -47,7 +47,7 @@ const steps = [
 <Base
   head={{
     title: `Proposal: Cloud Cost Optimization | ${AppConfig.title}`,
-    description: 'Proposal: holistic analysis and optimization of storage, egress, compute and query times for weather and climate data in the cloud, priced on measured savings.',
+    description: 'Proposal: analysis and optimization of storage, egress, compute and query times for weather and climate data in the cloud, priced on measured savings.',
   }}
   hideNav
 >
@@ -72,12 +72,11 @@ const steps = [
     <p class="mt-3 text-gray-300">
       Cloud storage and compute scale easily. Soon, cloud costs for storage,
       compute and egress
-      <strong class="text-gray-100">start scaling too</strong>.
+      start scaling too.
     </p>
     <p class="mt-3 text-gray-300">
-      I offer a holistic analysis and optimization of your use cases for
-      <strong class="text-gray-100">total cost of ownership</strong>: how data
-      is stored, chunked, moved and queried, not just one line on the bill. For
+      I look at your total cost of ownership: how data is stored, chunked,
+      moved and queried, across the whole bill. For
       what format choices alone can change, see Earthmover's
       <a class="text-cyan-400 hover:text-cyan-300" href="https://www.earthmover.io/blog/weather-forecast-data-icechunk-vs-iceberg" target="_blank" rel="noopener noreferrer" data-goatcounter-click="cloudopt-icechunk-iceberg" data-goatcounter-title="Cloud proposal: Icechunk vs Iceberg blog">Icechunk vs Iceberg comparison for weather forecast data</a>.
     </p>

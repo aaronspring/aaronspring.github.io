@@ -43,9 +43,9 @@ const Hero = () => (
             <a className={link} href="/work/">Max Planck Institute</a> (with{' '}
             <a className={link} href="/work/#wmo">WMO</a> and{' '}
             <a className={link} href="/work/#wmo">ECMWF</a>) to production ML at{' '}
-            <a className={link} href="/work/">XING</a>. Today I&rsquo;m a
-            trusted freelance partner for startups like{' '}
-            <a className={link} href="/work/">Earthmover</a>, collaborating
+            <a className={link} href="/work/">XING</a>. Today I freelance for
+            startups like{' '}
+            <a className={link} href="/work/">Earthmover</a> and work
             with <a className={link} href="/work/">Hugging Face</a> and{' '}
             <a className={link} href="/work/">NVIDIA</a>.
           </p>
