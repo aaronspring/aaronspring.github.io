@@ -80,7 +80,7 @@ const ProjectList = () => (
             </ul>
           </>
         }
-        win="Own the lowest-latency forecasts for a competitive edge in energy markets."
+        win="Your forecasts arrive before your competitors', an edge in energy trading."
         collaboration={
           <>
             <a
@@ -149,8 +149,8 @@ const ProjectList = () => (
         id="ai-product-engineering-workshops"
         name="AI Product Engineering Workshops"
         challenge="How to use hyped AI tools as an individual, a team, or a whole company?"
-        solution="2-day hands-on workshops on working effectively with coding agents: the mechanics underneath, the role shift on top, the craft in between."
-        win="Participants confidently use coding agents like Claude Code. The way of working outlasts the tool."
+        solution="2-day hands-on workshops on working effectively with coding agents, from how they work under the hood to how they change your daily work."
+        win="Participants confidently use coding agents like Claude Code, with habits that still apply when the tools change."
         img={{
           src: '/assets/images/project-agent-workshop.svg',
           alt: 'Hands-on coding agent workshop',

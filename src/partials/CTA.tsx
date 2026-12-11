@@ -5,7 +5,7 @@ const CTA = () => (
     <div className="flex flex-col items-center gap-4 rounded-xl bg-slate-800 px-8 py-12 text-center">
       <h2 className="text-3xl font-bold text-white">Get in touch</h2>
       <p className="text-gray-400">
-        Interested in working together? Reach out and I'll get back to you.
+        You have a data problem? Email me or message me on LinkedIn.
       </p>
       <div className="flex gap-4">
         <a
