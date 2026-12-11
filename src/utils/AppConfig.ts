@@ -2,7 +2,7 @@ export const AppConfig = {
   site_name: 'Aaron Spring',
   title: 'Aaron Spring',
   description:
-    'I help data teams ship low-latency geospatial data products. Freelance geospatial cloud data engineer in Hamburg, also working on AI and ML systems.',
+    'I help weather & climate startups turn terabytes of forecast data into fast, affordable cloud data products. Freelance geospatial cloud data engineer in Hamburg, also working on AI and ML systems.',
   author: 'Aaron Spring',
   job_title: 'Freelance Geospatial Cloud Data Engineer',
   same_as: [

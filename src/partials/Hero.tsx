@@ -19,8 +19,9 @@ const Hero = () => (
       description={
         <>
           <p className="text-xl font-semibold text-gray-100">
-            I help data teams ship low-latency{' '}
-            <a className={link} href="/#value-geospatial">geospatial data products</a>.
+            I help weather &amp; climate startups turn terabytes of forecast
+            data into{' '}
+            <a className={link} href="/#value-geospatial">fast, affordable cloud data products</a>.
           </p>
           <ul className="mt-4 list-disc list-inside">
             <li>
