@@ -174,8 +174,8 @@ const ProjectList = () => (
         ]}
       />
       <ProjectCard
-        id="arco-reanalysis"
-        name="ARCO Reanalysis"
+        id="arco-data-products"
+        name="Analysis-Ready Cloud-Optimized Data Products"
         challenge="Efficiently access the best up-to-date climate reanalysis."
         solution="Analysis-ready cloud-optimized (ARCO) reanalysis product on Earthmover Arraylake, dual-chunked for map and time-series access, with Icechunk ACID transactions and an SLA on freshness updating daily."
         win="Customers can subscribe to a ready-to-use reanalysis dataset. Time-series and map queries execute in under 3 seconds."

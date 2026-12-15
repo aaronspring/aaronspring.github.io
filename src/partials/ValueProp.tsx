@@ -25,7 +25,7 @@ const valueSections = [
         name: 'AI Solution Architect for Weather and Renewables',
         href: '#ai-solution-architect-weather',
       },
-      { name: 'ARCO Reanalysis', href: '#arco-reanalysis' },
+      { name: 'Analysis-Ready Cloud-Optimized Data Products', href: '#arco-data-products' },
       { name: 'S2S Forecast Challenge', href: '#s2s-forecast-challenge' },
     ],
   },
