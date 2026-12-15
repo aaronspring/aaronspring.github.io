@@ -1,8 +1,4 @@
-import {
-  GradientText,
-  HeroAvatar,
-  Section,
-} from 'astro-boilerplate-components';
+import { HeroAvatar, Section } from 'astro-boilerplate-components';
 
 // Inline links in the hero carry the accent colour alone — no arrow, so the
 // prose still reads as a sentence rather than a list of calls to action.
@@ -11,11 +7,7 @@ const link = 'text-cyan-400 hover:text-cyan-300';
 const Hero = () => (
   <Section>
     <HeroAvatar
-      title={
-        <>
-          Hi, I'm <GradientText>Aaron Spring</GradientText>.
-        </>
-      }
+      title="Hi, I'm Aaron Spring."
       description={
         <>
           <p className="text-xl font-semibold text-gray-100">

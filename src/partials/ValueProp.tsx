@@ -1,4 +1,4 @@
-import { GradientText, Section } from 'astro-boilerplate-components';
+import { Section } from 'astro-boilerplate-components';
 
 const valueSections = [
   {
@@ -60,13 +60,7 @@ const valueSections = [
 ];
 
 const ValueProp = () => (
-  <Section
-    title={
-      <>
-        Value <GradientText>Proposition</GradientText>
-      </>
-    }
-  >
+  <Section title="Value Proposition">
     <div className="flex flex-col gap-6">
       {valueSections.map((section) => (
         <div

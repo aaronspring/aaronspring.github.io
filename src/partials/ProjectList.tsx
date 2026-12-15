@@ -1,4 +1,4 @@
-import { GradientText, Section } from 'astro-boilerplate-components';
+import { Section } from 'astro-boilerplate-components';
 
 import { ProjectCard } from './ProjectCard';
 
@@ -8,9 +8,7 @@ const ProjectList = () => (
       /* The filter status shares the heading row, so toggling it never
          moves the project cards. */
       <div className="flex items-baseline justify-between gap-4">
-        <span>
-          Recent <GradientText>Projects</GradientText>
-        </span>
+        <span>Recent Projects</span>
         <div
           id="tag-filter-bar"
           className="flex min-w-0 items-baseline gap-2 whitespace-nowrap text-xs font-normal text-gray-400 sm:text-sm"
