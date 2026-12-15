@@ -8,6 +8,8 @@ export const AppConfig = {
   same_as: [
     'https://www.linkedin.com/in/springaaron/',
     'https://github.com/aaronspring',
+    'https://www.xing.com/profile/Aaron_Spring',
+    'https://www.freelancermap.de/profil/data-scientist-und-ai-engineer-ml-llm-systems-geospatial-data-engineering',
   ],
   locale_region: 'en-us',
   locale: 'en',

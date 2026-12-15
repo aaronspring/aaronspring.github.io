@@ -46,18 +46,33 @@ const steps = [
   { title: 'Pilot live integration', text: 'Operational nowcasts on new satellite data, delivered to your systems.' },
   { title: 'Production', text: 'Hardened pipeline with monitoring and alerting.' },
 ];
+
+const description = 'AI solar nowcasts for the next 2 hours at 2 km resolution, updated every 10 minutes. For energy providers, traders and storage operators.';
+
+const service = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'AI solar nowcasting for energy markets',
+  description,
+  url: new URL(Astro.url.pathname, Astro.site).href,
+  provider: {
+    '@type': 'Person',
+    name: AppConfig.author,
+    url: Astro.site?.href,
+  },
+};
 ---
 
 <Base
   head={{
-    title: `Proposal: Solar Nowcasting | ${AppConfig.title}`,
-    description: 'Proposal: AI solar nowcasting at 10-minute and 2 km resolution with 10-minute latency for energy providers, traders and storage operators.',
+    title: `AI Solar Nowcasting for Energy Markets | ${AppConfig.title}`,
+    description,
   }}
-  hideNav
+  jsonLd={service}
 >
   <div class="mx-auto max-w-screen-md px-3 py-6">
     <h1 class="text-3xl font-bold text-white">
-      Proposal: Solar nowcasting for energy markets
+      AI solar nowcasting for energy markets
     </h1>
     <p class="mt-4 text-gray-300">
       AI nowcasts of solar output for the next 2 hours, at 10-minute and 2 km

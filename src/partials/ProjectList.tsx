@@ -138,7 +138,7 @@ const ProjectList = () => (
             href: 'https://youtu.be/MK4SWY7y_E0?t=277',
           },
           {
-            label: 'Proposal',
+            label: 'Solar nowcasting service',
             href: '/proposal-nowcasting/',
           },
         ]}
@@ -174,11 +174,11 @@ const ProjectList = () => (
         ]}
       />
       <ProjectCard
-        id="arco-era5"
-        name="ARCO ERA5"
+        id="arco-reanalysis"
+        name="ARCO Reanalysis"
         challenge="Efficiently access the best up-to-date climate reanalysis."
-        solution="Analysis-ready cloud-optimized (ARCO) ERA5 on Earthmover Arraylake, dual-chunked for map and time-series access, with Icechunk ACID transactions and an SLA on freshness updating daily."
-        win="Customers can subscribe to a ready-to-use ERA5 dataset. Time-series and map queries execute in under 3 seconds."
+        solution="Analysis-ready cloud-optimized (ARCO) reanalysis product on Earthmover Arraylake, dual-chunked for map and time-series access, with Icechunk ACID transactions and an SLA on freshness updating daily."
+        win="Customers can subscribe to a ready-to-use reanalysis dataset. Time-series and map queries execute in under 3 seconds."
         img={{
           src: '/assets/images/project-climate-cloud.svg',
           alt: 'Climate array data in the cloud',

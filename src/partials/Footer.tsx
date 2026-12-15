@@ -9,10 +9,10 @@ const Footer = () => (
         © Copyright {new Date().getFullYear()} by {AppConfig.site_name}.
       </div>
       <div className="flex gap-4 text-sm text-gray-400">
-        <a className="hover:text-cyan-400" href="/impressum">
+        <a className="hover:text-cyan-400" href="/impressum/">
           Impressum
         </a>
-        <a className="hover:text-cyan-400" href="/datenschutz">
+        <a className="hover:text-cyan-400" href="/datenschutz/">
           Datenschutz
         </a>
       </div>

@@ -6,7 +6,7 @@ import { ValueProp } from '@/partials/ValueProp';
 import Base from '@/templates/Base.astro';
 import { AppConfig } from '@/utils/AppConfig';
 
-const { title } = AppConfig;
+const title = `${AppConfig.title} | ${AppConfig.job_title}`;
 const { description } = AppConfig;
 
 const person = {
@@ -24,8 +24,12 @@ const person = {
   sameAs: AppConfig.same_as,
   knowsAbout: [
     'Geospatial data engineering',
+    'Weather data',
     'Climate data',
-    'ERA5',
+    'Zarr',
+    'Icechunk',
+    'Cloud cost optimization',
+    'Climate reanalysis',
     'Machine learning',
     'AI engineering',
     'Agentic AI systems',
