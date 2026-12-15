@@ -15,22 +15,6 @@ const Hero = () => (
             data into{' '}
             <a className={link} href="/#value-geospatial">fast, affordable cloud data products</a>.
           </p>
-          <ul className="mt-4 list-disc list-inside">
-            <li>
-              Terabyte-scale{' '}
-              <a className={link} href="/#value-geospatial">climate data</a>{' '}
-              &rarr; analysis-ready, cloud-optimized for fast queries
-            </li>
-            <li>
-              A generative idea &rarr; verifiable{' '}
-              <a className={link} href="/#value-ai">GenAI</a> prototype to
-              deployed system
-            </li>
-            <li>
-              Historical user data &rarr; predict behavior with classical{' '}
-              <a className={link} href="/#value-ml">machine learning</a>
-            </li>
-          </ul>
           <p className="mt-4">
             10 years building data systems, from climate research at the{' '}
             <a className={link} href="/work/">Max Planck Institute</a> (with{' '}
@@ -44,16 +28,14 @@ const Hero = () => (
             <a className={link} href="/work/">NVIDIA</a>.
           </p>
           <p className="mt-4">
-            Freelancer based in Hamburg, Germany {' '}
-            <a className={link} href="/#contact" aria-label="Get in touch">
-              <span aria-hidden="true">&#x2709;&#xFE0F;</span>
-            </a>
+            Freelancer based in Hamburg, Germany.{' '}
+            <a className={link} href="/#contact">Get in touch</a>
           </p>
         </>
       }
       avatar={
         <img
-          className="h-52 w-52 rounded-full object-cover border-4 border-cyan-400"
+          className="h-52 w-52 rounded-full object-cover"
           src="/assets/images/profile.jpeg"
           alt="Aaron Spring"
           width={208}

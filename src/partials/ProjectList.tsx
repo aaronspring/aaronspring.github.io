@@ -29,7 +29,7 @@ const ProjectList = () => (
       </div>
     }
   >
-    <div className="flex flex-col gap-6" id="project-list">
+    <div className="flex flex-col gap-10" id="project-list">
       <ProjectCard
         id="ai-solution-architect-weather"
         name="AI Solution Architect for Weather and Renewables"
@@ -267,7 +267,7 @@ const ProjectList = () => (
         name="S2S Forecast Challenge"
         challenge="Run a Kaggle-style challenge for sub-seasonal climate forecasts with low entry barriers"
         solution="Curated training datasets and a verification pipeline based on git-lfs and renku notebooks for forecast submissions automatically evaluated on standardized metrics."
-        collaboration="Swiss Data Science Center (SDSC), World Meteorological Organization (WMO) and European Centre for Medium-Range Weather Forecasts (ECMWF)."
+        collaboration="the Swiss Data Science Center (SDSC), the World Meteorological Organization (WMO) and the European Centre for Medium-Range Weather Forecasts (ECMWF)."
         img={{
           src: '/assets/images/project-climate-forecast.svg',
           alt: 'Climate data forecasting with AI',

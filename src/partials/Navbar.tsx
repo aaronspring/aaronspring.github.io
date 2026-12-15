@@ -1,5 +1,4 @@
 import {
-  Logo,
   NavbarTwoColumns,
   NavMenu,
   NavMenuItem,
@@ -10,21 +9,15 @@ const Navbar = () => (
   <Section>
     <NavbarTwoColumns>
       <a href="/">
-        <Logo
-          icon={
-            <img
-              className="mr-2 h-10 w-10"
-              src="/assets/images/logo.svg"
-              alt="Aaron Spring logo"
-            />
-          }
-          name="Aaron Spring"
-        />
+        <div className="flex items-center text-xl font-bold text-gray-100">
+          <img className="mr-2 h-10 w-10" src="/assets/images/logo.svg" alt="" />
+          Aaron Spring
+        </div>
       </a>
 
       <NavMenu>
         <NavMenuItem href="/work/">CV</NavMenuItem>
-        <NavMenuItem href="/#value">Value</NavMenuItem>
+        <NavMenuItem href="/#value">What I do</NavMenuItem>
         <NavMenuItem href="/#projects">Projects</NavMenuItem>
         <NavMenuItem href="/#contact">Contact</NavMenuItem>
         <li>

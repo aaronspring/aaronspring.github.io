@@ -1,12 +1,6 @@
 /*
- * Project tags come in three kinds, and each kind gets one muted colour:
- *
- *   domain  — the business/problem space (cyan, the site accent)
- *   skill   — methods and capabilities (violet)
- *   tool    — languages, libraries, services (neutral)
- *
- * Cards render tags grouped in that order, so a reader scans domain first
- * and stack last instead of a random colour wall.
+ * Project tags come in three kinds, used only to order them on a card:
+ * domain (the problem space), then skill (methods), then tool (stack).
  */
 
 export const TagKind = {
@@ -63,7 +57,7 @@ const tagKinds: Record<string, TagKindValue> = {
 
 const kindOrder: TagKindValue[] = [TagKind.DOMAIN, TagKind.SKILL, TagKind.TOOL];
 
-export const kindOf = (label: string): TagKindValue =>
+const kindOf = (label: string): TagKindValue =>
   tagKinds[label] ?? TagKind.TOOL;
 
 /** Domain tags first, then skills, then tools; author order kept within a kind. */

@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 
-import { kindOf, sortTags } from '@/utils/tags';
+import { sortTags } from '@/utils/tags';
 
 type LinkEntry = { label: string; href: string };
 
@@ -29,12 +29,12 @@ const ProjectCard = ({
 }: Props) => (
   <div
     id={id}
-    className="project-card flex scroll-mt-24 flex-col gap-6 rounded-md border border-slate-700 bg-slate-800 p-6 md:flex-row"
+    className="project-card flex scroll-mt-6 flex-col gap-6 border-t border-slate-700 pt-8 md:flex-row"
     data-tags={tags.join('|')}
   >
     <div className="w-full shrink-0 md:w-36">
       <img
-        className="h-24 w-full rounded-md object-contain md:h-full md:w-36"
+        className="h-24 w-24 object-contain md:h-36 md:w-36"
         src={img.src}
         alt={img.alt}
         loading="lazy"
@@ -42,33 +42,11 @@ const ProjectCard = ({
     </div>
     <div className="flex flex-col gap-3">
       <h3 className="text-xl font-semibold text-gray-100">{name}</h3>
-      <div>
-        <p className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
-          Business Challenge
-        </p>
-        <p className="mt-1 text-sm text-gray-300">{challenge}</p>
-      </div>
-      <div>
-        <p className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
-          Solution
-        </p>
-        <div className="mt-1 text-sm text-gray-300">{solution}</div>
-      </div>
-      {win && (
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
-            Win
-          </p>
-          <p className="mt-1 text-sm text-gray-300">{win}</p>
-        </div>
-      )}
+      <p className="font-medium text-gray-200">{challenge}</p>
+      <div className="text-sm text-gray-300">{solution}</div>
+      {win && <p className="text-sm text-gray-300">{win}</p>}
       {collaboration && (
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-cyan-400">
-            Collaboration
-          </p>
-          <p className="mt-1 text-sm text-gray-300">{collaboration}</p>
-        </div>
+        <p className="text-sm text-gray-300">With {collaboration}</p>
       )}
       {links && links.length > 0 && (
         <div className="flex flex-wrap gap-4">
@@ -90,7 +68,7 @@ const ProjectCard = ({
           <button
             key={label}
             type="button"
-            className={`tag tag-${kindOf(label)}`}
+            className="tag"
             data-tag={label}
             aria-pressed="false"
             title={`Show projects tagged ${label}`}

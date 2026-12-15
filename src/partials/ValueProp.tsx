@@ -60,24 +60,22 @@ const valueSections = [
 ];
 
 const ValueProp = () => (
-  <Section title="Value Proposition">
-    <div className="flex flex-col gap-6">
+  <Section title="What I do">
+    <div className="flex flex-col gap-8">
       {valueSections.map((section) => (
         <div
           key={section.id}
           id={section.id}
-          className="scroll-mt-24 rounded-lg border border-slate-700 bg-slate-800 p-6"
+          className="scroll-mt-6 border-t border-slate-700 pt-6"
         >
-          <h2 className="text-lg font-semibold text-cyan-400">{section.role}</h2>
+          <h2 className="text-lg font-semibold text-gray-100">{section.role}</h2>
           <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-gray-300">
             {section.bullets.map((b, i) => (
               <li key={i}>{b}</li>
             ))}
           </ul>
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1">
-            <span className="text-xs font-semibold uppercase tracking-wider text-gray-400">
-              Projects
-            </span>
+            <span className="text-sm text-gray-400">Projects:</span>
             {section.projects.map((project) => (
               <a
                 key={project.href}

@@ -56,9 +56,8 @@ const steps = [
   hideNav
 >
   <div class="mx-auto max-w-screen-md px-3 py-6">
-    <p class="text-xs font-semibold uppercase tracking-wider text-gray-400">Proposal</p>
-    <h1 class="mt-2 text-3xl font-bold text-white">
-      Solar nowcasting for energy markets
+    <h1 class="text-3xl font-bold text-white">
+      Proposal: Solar nowcasting for energy markets
     </h1>
     <p class="mt-4 text-gray-300">
       AI nowcasts of solar output for the next 2 hours, at 10-minute and 2 km
@@ -72,10 +71,9 @@ const steps = [
       power.
     </p>
     <p class="mt-3 text-gray-300">
-      The edge is
-      <strong class="text-gray-100">generative cloud evolution</strong>: the
-      model lets clouds form and dissolve, where conventional nowcasts only
-      advect a frozen cloud field.
+      The model is generative, so clouds can
+      <strong class="text-gray-100">form and dissolve</strong>. Conventional
+      nowcasts only advect a frozen cloud field.
     </p>
     <p class="mt-3 text-gray-300">
       I
@@ -86,14 +84,14 @@ const steps = [
     </p>
 
     <h2 class="mt-6 text-xl font-semibold text-gray-100">Who it's for</h2>
-    <div class="mt-3 grid gap-4 sm:grid-cols-3">
+    <dl class="mt-3 space-y-3">
       {audiences.map((a) => (
-        <div class="rounded-lg border border-slate-700 bg-slate-800 p-4">
-          <h3 class="text-sm font-semibold text-gray-100">{a.who}</h3>
-          <p class="mt-1 text-sm text-gray-400">{a.what}</p>
+        <div>
+          <dt class="font-medium text-gray-100">{a.who}</dt>
+          <dd class="text-gray-300">{a.what}</dd>
         </div>
       ))}
-    </div>
+    </dl>
 
     <section class="mt-10">
       <!-- The dashboard lays out at a fixed 1920x1080; show only its map panel (x 24-1356, y 100-928). -->
@@ -142,7 +140,7 @@ const steps = [
       </p>
     </section>
 
-    <section class="mt-10 rounded-lg border border-slate-700 bg-slate-800 p-4">
+    <section class="mt-10">
       <h2 class="text-xl font-semibold text-gray-100">Two possible routes</h2>
       <ul class="mt-2 list-disc space-y-1 pl-5 text-gray-300">
         <li>
@@ -188,8 +186,8 @@ const steps = [
       <h2 class="text-xl font-semibold text-gray-100">Benefit</h2>
       <p class="mt-3 text-gray-300">
         The value depends on your portfolio and the decisions you make with it,
-        so let's quantify it together. The decision is simple: does it save or
-        earn more than the costs above?
+        so let's quantify it together: does it save or earn more than the costs
+        above?
         Outputs for
         <a class="text-cyan-400 hover:text-cyan-300" href="https://app.earthmover.io/nvidia/stormscope_eu_gtc_berlin_2026_EU_region" target="_blank" rel="noopener noreferrer" data-goatcounter-click="proposal-demo-data" data-goatcounter-title="Proposal: 17 demo days">17 demo days</a>
         are available (after free login).
@@ -198,52 +196,38 @@ const steps = [
 
     <section class="mt-10">
       <h2 class="text-xl font-semibold text-gray-100">Project milestones</h2>
-      <ol class="mt-3 space-y-3">
-        {steps.map((s, i) => (
-          <li class="flex gap-3">
-            <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-cyan-500 text-sm font-semibold text-[#fff]">{i + 1}</span>
-            <div>
-              <p class="font-medium text-gray-100">{s.title}</p>
-              <p class="text-sm text-gray-400">{s.text}</p>
-            </div>
+      <ol class="mt-3 list-decimal space-y-3 pl-5 text-gray-300">
+        {steps.map((s) => (
+          <li>
+            <span class="font-medium text-gray-100">{s.title}.</span> {s.text}
           </li>
         ))}
       </ol>
     </section>
 
-    <section class="mt-10 rounded-lg border border-slate-700 bg-slate-800 p-4">
-      <p class="text-gray-300">
+    <section id="proposal-end" class="mt-10 border-t border-slate-700 pt-6">
+      <h2 class="text-xl font-semibold text-gray-100">Contact</h2>
+      <p class="mt-3 text-gray-300">
         Suppose a 2 km cloud cover state-of-the-art generative data product,
-        updated every 10 minutes with
-        10-minute latency, were available. What business value would it create
-        for you?
+        updated every 10 minutes with 10-minute latency, were available. What
+        business value would it create for you? Email me or message me on
+        LinkedIn, and feel free to share this page internally.
       </p>
-    </section>
-
-    <section id="proposal-end" class="mx-auto mt-10 flex w-fit max-w-full flex-col items-center gap-2 rounded-xl bg-slate-800 px-8 py-6 text-center">
-      <h2 class="text-2xl font-bold text-white">Let's talk</h2>
-      <p class="text-gray-400">Share this internally and get in touch.</p>
-      <div class="mt-1 flex gap-4">
+      <div class="mt-3 flex flex-wrap gap-x-6 gap-y-2">
         <a
+          class="font-medium text-cyan-400 hover:text-cyan-300"
+          href="mailto:draaronspring@proton.me?subject=Solar%20nowcasting%20proposal"
+          data-goatcounter-click="proposal-email"
+          data-goatcounter-title="Proposal: Email"
+        >Email</a>
+        <a
+          class="font-medium text-cyan-400 hover:text-cyan-300"
           href="https://www.linkedin.com/in/springaaron/"
           target="_blank"
           rel="noopener noreferrer"
           data-goatcounter-click="proposal-linkedin"
           data-goatcounter-title="Proposal: LinkedIn"
-        >
-          <img class="h-10 w-10 hover:translate-y-1" src="/assets/images/linkedin-icon.png" alt="LinkedIn" loading="lazy" />
-        </a>
-        <a
-          href="mailto:draaronspring@proton.me?subject=Solar%20nowcasting%20proposal"
-          aria-label="Email"
-          data-goatcounter-click="proposal-email"
-          data-goatcounter-title="Proposal: Email"
-        >
-          <svg class="h-10 w-10 stroke-cyan-500 hover:translate-y-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="4" width="20" height="16" rx="2" />
-            <path d="M2 7l10 7 10-7" />
-          </svg>
-        </a>
+        >LinkedIn</a>
       </div>
     </section>
   </div>
