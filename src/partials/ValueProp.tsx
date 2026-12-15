@@ -10,13 +10,13 @@ const valueSections = [
       <>
         Build low-latency AI forecasting pipelines
         <a className="ml-4 font-medium text-cyan-400 hover:text-cyan-300" href="/proposal-nowcasting/">
-          proposal &raquo;
+          solar nowcasting &raquo;
         </a>
       </>,
       <>
         Optimize storage, chunking, throughput and cloud cost
         <a className="ml-4 font-medium text-cyan-400 hover:text-cyan-300" href="/proposal-cloud-optimization/">
-          proposal &raquo;
+          cloud cost optimization &raquo;
         </a>
       </>,
     ],
@@ -25,7 +25,7 @@ const valueSections = [
         name: 'AI Solution Architect for Weather and Renewables',
         href: '#ai-solution-architect-weather',
       },
-      { name: 'ARCO ERA5', href: '#arco-era5' },
+      { name: 'Analysis-Ready Cloud-Optimized Data Products', href: '#arco-data-products' },
       { name: 'S2S Forecast Challenge', href: '#s2s-forecast-challenge' },
     ],
   },

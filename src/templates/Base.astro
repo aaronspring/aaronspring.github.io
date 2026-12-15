@@ -9,7 +9,6 @@ export interface Props {
     title: string;
     description: string;
   };
-  hideNav?: boolean;
   /** Keep the page out of search results (e.g. Impressum, Datenschutz). */
   noindex?: boolean;
   /** Structured data for this page, emitted as JSON-LD. */
@@ -20,7 +19,6 @@ export interface Props {
 
 const {
   head: { title, description },
-  hideNav = false,
   noindex = false,
   jsonLd,
   image = '/og-image.png',
@@ -38,6 +36,8 @@ const imageUrl = new URL(image, Astro.site).href;
     <meta name='description' content={description} />
     <meta name='author' content={AppConfig.author} />
     {noindex && <meta name='robots' content='noindex' />}
+    {/* Google Search Console ownership: removing this un-verifies the site. */}
+    <meta name='google-site-verification' content='Qi4LT4GVgzzVoTIjQYHTqXg9FgMej40fp_uLoKvKmRs' />
     <link rel='canonical' href={canonical} />
 
     <meta property='og:type' content='website' />
@@ -101,7 +101,7 @@ const imageUrl = new URL(image, Astro.site).href;
             async src="//gc.zgo.at/count.js"></script>
   </head>
   <body class='bg-slate-900 text-gray-100'>
-    {!hideNav && <Navbar />}
+    <Navbar />
 
     <slot></slot>
 

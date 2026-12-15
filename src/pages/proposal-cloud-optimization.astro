@@ -35,20 +35,42 @@ const steps = [
   { title: 'Optimize', text: 'Rechunk and restructure data, move workloads, and tune compute together with your team.' },
   { title: 'Measure and settle', text: 'Compare the monthly bills against the baseline. My fee follows the measured savings.' },
 ];
+
+const description = 'I analyze and optimize storage, egress, compute and query times for weather and climate data in Zarr, Icechunk, NetCDF and GRIB. Optimization fee tied to measured savings.';
+
+const service = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Cloud cost optimization for weather and climate data',
+  description,
+  url: new URL(Astro.url.pathname, Astro.site).href,
+  provider: {
+    '@type': 'Person',
+    name: AppConfig.author,
+    url: Astro.site?.href,
+  },
+};
 ---
 
 <Base
   head={{
-    title: `Proposal: Cloud Cost Optimization | ${AppConfig.title}`,
-    description: 'Proposal: analysis and optimization of storage, egress, compute and query times for weather and climate data in the cloud, priced on measured savings.',
+    title: `Weather Data Cloud Cost Optimization | ${AppConfig.title}`,
+    description,
   }}
-  hideNav
+  jsonLd={service}
 >
   <div class="mx-auto max-w-screen-md px-3 py-6">
     <h1 class="text-3xl font-bold text-white">
-      Proposal: Cloud cost optimization for weather and climate data
+      Cloud cost optimization for weather and climate data
     </h1>
     <p class="mt-4 text-gray-300">
+      I analyze and optimize your weather and climate data workloads for
+      <strong class="text-gray-100">total cost of ownership</strong>: how Zarr,
+      Icechunk, NetCDF and GRIB data is stored, chunked, moved and queried. For
+      what format choices alone can change, see Earthmover's
+      <a class="text-cyan-400 hover:text-cyan-300" href="https://www.earthmover.io/blog/weather-forecast-data-icechunk-vs-iceberg" target="_blank" rel="noopener noreferrer" data-goatcounter-click="cloudopt-icechunk-iceberg" data-goatcounter-title="Cloud proposal: Icechunk vs Iceberg blog">Icechunk vs Iceberg comparison for weather forecast data</a>.
+    </p>
+    <p class="mt-3 text-gray-300">
       Getting started with weather and climate data in the cloud is easy: free
       credits from commercial cloud providers (AWS, GCP, Cloudflare),
       <a class="text-cyan-400 hover:text-cyan-300" href="https://www.coiled.io/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="cloudopt-coiled" data-goatcounter-title="Cloud proposal: Coiled">Coiled</a>
@@ -66,13 +88,6 @@ const steps = [
       compute and egress
       <strong class="text-gray-100">start scaling too</strong>.
     </p>
-    <p class="mt-3 text-gray-300">
-      I analyze and optimize your use cases for
-      <strong class="text-gray-100">total cost of ownership</strong>: how data
-      is stored, chunked, moved and queried. For
-      what format choices alone can change, see Earthmover's
-      <a class="text-cyan-400 hover:text-cyan-300" href="https://www.earthmover.io/blog/weather-forecast-data-icechunk-vs-iceberg" target="_blank" rel="noopener noreferrer" data-goatcounter-click="cloudopt-icechunk-iceberg" data-goatcounter-title="Cloud proposal: Icechunk vs Iceberg blog">Icechunk vs Iceberg comparison for weather forecast data</a>.
-    </p>
 
     <h2 class="mt-6 text-xl font-semibold text-gray-100">What to optimize</h2>
     <p class="mt-3 text-gray-300">
@@ -83,7 +98,7 @@ const steps = [
       <h2 class="text-xl font-semibold text-gray-100">Track record</h2>
       <ul class="mt-3 list-disc space-y-1 pl-5 text-gray-300">
         <li>
-          <a class="text-cyan-400 hover:text-cyan-300" href="/#arco-era5" data-goatcounter-click="cloudopt-arco-era5" data-goatcounter-title="Cloud proposal: ARCO ERA5">ARCO ERA5</a>:
+          <a class="text-cyan-400 hover:text-cyan-300" href="/#arco-data-products" data-goatcounter-click="cloudopt-arco-data-products" data-goatcounter-title="Cloud proposal: ARCO data products">Analysis-ready cloud-optimized data products</a>:
           dual-chunked for map and time-series access, with map and
           time-series queries in under 3 seconds.
         </li>

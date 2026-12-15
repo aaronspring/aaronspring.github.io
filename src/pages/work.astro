@@ -9,42 +9,63 @@ const workEntries = [
     dateEnd: 'Present',
     location: 'Remote',
     bullets: [
-      'Architect and build low-latency pipelines bringing AI-based weather forecasts from satellite to users’ phones (90 s from GOES, 10 min from EUMETSAT) in collaboration with <a class="text-cyan-400 hover:text-cyan-300" href="https://www.earthmover.io/blog/building-a-low-latency-earth-2-nowcasting-pipeline-with-earthmover">NVIDIA</a> and <a class="text-cyan-400 hover:text-cyan-300" href="https://huggingface.co/blog/hugging-science/earthmover-hf">Hugging Face</a>',
-      'Own the AWS pipeline of an analysis-ready, cloud-optimized, daily-updating dual-chunked ERA5 data cube (500TB + 20GB/day) for the Earthmover marketplace',
+      'Architect and build low-latency pipelines bringing AI-based weather forecasts from satellite to users’ phones (90 seconds from GOES, 10 minutes from EUMETSAT) in collaboration with <a class="text-cyan-400 hover:text-cyan-300" href="https://www.earthmover.io/blog/building-a-low-latency-earth-2-nowcasting-pipeline-with-earthmover">NVIDIA</a> and <a class="text-cyan-400 hover:text-cyan-300" href="https://huggingface.co/blog/hugging-science/earthmover-hf">Hugging Face</a>',
+      'Own the AWS pipeline of an analysis-ready, cloud-optimized, daily-updating dual-chunked reanalysis data cube (500TB + 20GB/day) for the Earthmover marketplace',
       'Run 2-day hands-on <a class="text-cyan-400 hover:text-cyan-300" href="/#ai-product-engineering-workshops">AI trainings</a> on working effectively with coding agents for <a class="text-cyan-400 hover:text-cyan-300" href="https://www.hackersandwizards.dev/trainings/agentic-engineering-for-developers/">Hackers &amp; Wizards</a>',
     ],
   },
   {
     company: 'New Work SE (XING)',
-    role: 'Data Scientist, AI Engineer',
-    dateStart: 'Mar 2025',
+    dateStart: 'Jan 2023',
     dateEnd: 'Mar 2026',
     location: 'Hamburg',
-    bullets: [
-      'Developed end-to-end LLM-powered recruiting agent from concept to production with RAG retrieval, reranking, prompting, tracing and guardrails',
-      'Reduced recruiter review load by narrowing 20M profiles to 200 prescreened, then 10 interested applicants per posting via personalized outreach',
-    ],
-  },
-  {
-    company: 'New Work SE (XING Marketing Solutions)',
-    role: 'Data Scientist, Machine Learning Engineer',
-    dateStart: 'Jan 2023',
-    dateEnd: 'Feb 2025',
-    location: 'Hamburg',
-    bullets: [
-      'Migrated ad CTR prediction from logistic regression to a deep neural network as calibrated recommender system, delivering 2% RPI uplift for a €14M business',
-      'Feature engineering for personalization of CTR prediction and A/B testing',
-      'Developed LLM-powered ad copy improvement reaching 10% adoption within three months and improving CTR by 15%',
+    roles: [
+      {
+        role: 'Data Scientist, AI Engineer',
+        dateStart: 'Mar 2025',
+        dateEnd: 'Mar 2026',
+        bullets: [
+          'Developed end-to-end LLM-powered recruiting agent from concept to production with RAG retrieval, reranking, prompting, tracing and guardrails',
+          'Reduced recruiter review load by narrowing 20M profiles to 200 prescreened, then 10 interested applicants per posting via personalized outreach',
+        ],
+      },
+      {
+        role: 'Data Scientist, Machine Learning Engineer',
+        dateStart: 'Jan 2023',
+        dateEnd: 'Feb 2025',
+        bullets: [
+          'Migrated ad CTR prediction from logistic regression to a deep neural network as calibrated recommender system, delivering 2% RPI uplift for the €14M XING Marketing Solutions business',
+          'Feature engineering for personalization of CTR prediction and A/B testing',
+          'Developed LLM-powered ad copy improvement reaching 10% adoption within three months and improving CTR by 15%',
+        ],
+      },
     ],
   },
   {
     company: 'Max-Planck-Institut für Meteorologie',
-    role: 'PostDoc',
-    dateStart: 'May 2021',
+    dateStart: 'Mar 2018',
     dateEnd: 'Jan 2023',
     location: 'Hamburg',
-    bullets: [
-      'Disentangled the COVID-19 response from variability in atmospheric CO₂',
+    roles: [
+      {
+        role: 'PostDoc',
+        dateStart: 'May 2021',
+        dateEnd: 'Jan 2023',
+        bullets: [
+          'Disentangled the COVID-19 response from variability in atmospheric CO₂',
+        ],
+      },
+      {
+        role: 'PhD Candidate',
+        dateStart: 'Mar 2018',
+        dateEnd: 'Apr 2021',
+        bullets: [
+          'Orchestrated Earth-System-Model simulations and analyzed a 40TB+ data cube',
+          'Co-created & maintained <a class="text-cyan-400 hover:text-cyan-300" href="https://github.com/pangeo-data/climpred">climpred</a>, open-source forecast-verification package',
+          'Published three peer-reviewed first-author papers',
+          'PhD thesis: <a class="text-cyan-400 hover:text-cyan-300" href="https://pure.mpg.de/rest/items/item_3289580/component/file_3325415/content">Internal Variability and Potential Predictability of the Global Carbon Cycle in a Perfect-Model Framework</a>',
+        ],
+      },
     ],
   },
   {
@@ -59,19 +80,6 @@ const workEntries = [
       'Architected data pipeline on renkulab.io for 5TB+ of forecast data',
     ],
   },
-  {
-    company: 'Max-Planck-Institut für Meteorologie',
-    role: 'PhD Candidate',
-    dateStart: 'Mar 2018',
-    dateEnd: 'Apr 2021',
-    location: 'Hamburg',
-    bullets: [
-      'Orchestrated Earth-System-Model simulations and analyzed a 40TB+ data cube',
-      'Co-created & maintained <a class="text-cyan-400 hover:text-cyan-300" href="https://github.com/pangeo-data/climpred">climpred</a>, open-source forecast-verification package',
-      'Published three peer-reviewed first-author papers',
-      'PhD thesis: <a class="text-cyan-400 hover:text-cyan-300" href="https://pure.mpg.de/rest/items/item_3289580/component/file_3325415/content">Internal Variability and Potential Predictability of the Global Carbon Cycle in a Perfect-Model Framework</a>',
-    ],
-  },
 ];
 
 const education = [
@@ -82,7 +90,7 @@ const education = [
 
 const skills = [
   { label: 'Languages', items: 'Python, SQL, Scala, Bash' },
-  { label: 'GeoOps', items: 'xarray, dask, numpy, geopandas, icechunk, zarr, netCDF, GRIB, parquet, shapefiles' },
+  { label: 'GeoOps', items: 'xarray, dask, numpy, geopandas, icechunk, zarr, VirtualiZarr, netCDF, GRIB, parquet, shapefiles' },
   { label: 'Data Science', items: 'pandas, TensorFlow, PyTorch, scikit-learn, MLflow, Metaflow, Snowflake, Spark, Airflow' },
   { label: 'DevOps', items: 'CI/CD, TDD, EDD, GitHub Actions, git, Docker, FastAPI, REST, AWS' },
   { label: 'LLMOps', items: 'LangChain, Qdrant, Langfuse, sentence-transformers, pydantic, skills/MCP, Claude' },
@@ -90,7 +98,7 @@ const skills = [
 ];
 ---
 
-<Base head={{ title: `CV | ${AppConfig.title}`, description: 'CV of Aaron Spring.' }}>
+<Base head={{ title: `CV | ${AppConfig.title}, ${AppConfig.job_title}`, description: 'CV of Aaron Spring: freelance geospatial cloud data engineer, previously AI and ML engineer at XING and climate researcher at the Max Planck Institute for Meteorology.' }}>
   <div class="mx-auto max-w-screen-lg px-3 py-6">
     <div class="mb-8">
       <h1 class="text-3xl font-bold text-white">
@@ -109,9 +117,22 @@ const skills = [
               {entry.dateStart} – {entry.dateEnd} · {entry.location}
             </p>
           </div>
-          <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-gray-300">
-            {entry.bullets.map((b) => <li set:html={b}></li>)}
-          </ul>
+          {entry.bullets && (
+            <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-gray-300">
+              {entry.bullets.map((b) => <li set:html={b}></li>)}
+            </ul>
+          )}
+          {entry.roles?.map((r) => (
+            <div class="mt-4">
+              <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
+                <h3 class="text-sm italic text-gray-400">{r.role}</h3>
+                <p class="shrink-0 text-sm text-gray-400">{r.dateStart} – {r.dateEnd}</p>
+              </div>
+              <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-gray-300">
+                {r.bullets.map((b) => <li set:html={b}></li>)}
+              </ul>
+            </div>
+          ))}
         </div>
       ))}
     </div>
