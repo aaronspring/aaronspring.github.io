@@ -16,30 +16,56 @@ const workEntries = [
   },
   {
     company: 'New Work SE (XING)',
-    role: 'Data Scientist, Machine Learning Engineer, AI Engineer',
     dateStart: 'Jan 2023',
     dateEnd: 'Mar 2026',
     location: 'Hamburg',
-    bullets: [
-      'Developed end-to-end LLM-powered recruiting agent from concept to production with RAG retrieval, reranking, prompting, tracing and guardrails',
-      'Reduced recruiter review load by narrowing 20M profiles to 200 prescreened, then 10 interested applicants per posting via personalized outreach',
-      'Migrated ad CTR prediction from logistic regression to a deep neural network as calibrated recommender system, delivering 2% RPI uplift for the €14M XING Marketing Solutions business',
-      'Feature engineering for personalization of CTR prediction and A/B testing',
-      'Developed LLM-powered ad copy improvement reaching 10% adoption within three months and improving CTR by 15%',
+    roles: [
+      {
+        role: 'Data Scientist, AI Engineer',
+        dateStart: 'Mar 2025',
+        dateEnd: 'Mar 2026',
+        bullets: [
+          'Developed end-to-end LLM-powered recruiting agent from concept to production with RAG retrieval, reranking, prompting, tracing and guardrails',
+          'Reduced recruiter review load by narrowing 20M profiles to 200 prescreened, then 10 interested applicants per posting via personalized outreach',
+        ],
+      },
+      {
+        role: 'Data Scientist, Machine Learning Engineer',
+        dateStart: 'Jan 2023',
+        dateEnd: 'Feb 2025',
+        bullets: [
+          'Migrated ad CTR prediction from logistic regression to a deep neural network as calibrated recommender system, delivering 2% RPI uplift for the €14M XING Marketing Solutions business',
+          'Feature engineering for personalization of CTR prediction and A/B testing',
+          'Developed LLM-powered ad copy improvement reaching 10% adoption within three months and improving CTR by 15%',
+        ],
+      },
     ],
   },
   {
     company: 'Max-Planck-Institut für Meteorologie',
-    role: 'PhD Candidate, PostDoc',
     dateStart: 'Mar 2018',
     dateEnd: 'Jan 2023',
     location: 'Hamburg',
-    bullets: [
-      'Disentangled the COVID-19 response from variability in atmospheric CO₂',
-      'Orchestrated Earth-System-Model simulations and analyzed a 40TB+ data cube',
-      'Co-created & maintained <a class="text-cyan-400 hover:text-cyan-300" href="https://github.com/pangeo-data/climpred">climpred</a>, open-source forecast-verification package',
-      'Published three peer-reviewed first-author papers',
-      'PhD thesis: <a class="text-cyan-400 hover:text-cyan-300" href="https://pure.mpg.de/rest/items/item_3289580/component/file_3325415/content">Internal Variability and Potential Predictability of the Global Carbon Cycle in a Perfect-Model Framework</a>',
+    roles: [
+      {
+        role: 'PostDoc',
+        dateStart: 'May 2021',
+        dateEnd: 'Jan 2023',
+        bullets: [
+          'Disentangled the COVID-19 response from variability in atmospheric CO₂',
+        ],
+      },
+      {
+        role: 'PhD Candidate',
+        dateStart: 'Mar 2018',
+        dateEnd: 'Apr 2021',
+        bullets: [
+          'Orchestrated Earth-System-Model simulations and analyzed a 40TB+ data cube',
+          'Co-created & maintained <a class="text-cyan-400 hover:text-cyan-300" href="https://github.com/pangeo-data/climpred">climpred</a>, open-source forecast-verification package',
+          'Published three peer-reviewed first-author papers',
+          'PhD thesis: <a class="text-cyan-400 hover:text-cyan-300" href="https://pure.mpg.de/rest/items/item_3289580/component/file_3325415/content">Internal Variability and Potential Predictability of the Global Carbon Cycle in a Perfect-Model Framework</a>',
+        ],
+      },
     ],
   },
   {
@@ -91,9 +117,22 @@ const skills = [
               {entry.dateStart} – {entry.dateEnd} · {entry.location}
             </p>
           </div>
-          <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-gray-300">
-            {entry.bullets.map((b) => <li set:html={b}></li>)}
-          </ul>
+          {entry.bullets && (
+            <ul class="mt-3 list-disc space-y-1 pl-5 text-sm text-gray-300">
+              {entry.bullets.map((b) => <li set:html={b}></li>)}
+            </ul>
+          )}
+          {entry.roles?.map((r) => (
+            <div class="mt-4">
+              <div class="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
+                <h3 class="text-sm italic text-gray-400">{r.role}</h3>
+                <p class="shrink-0 text-sm text-gray-400">{r.dateStart} – {r.dateEnd}</p>
+              </div>
+              <ul class="mt-2 list-disc space-y-1 pl-5 text-sm text-gray-300">
+                {r.bullets.map((b) => <li set:html={b}></li>)}
+              </ul>
+            </div>
+          ))}
         </div>
       ))}
     </div>
