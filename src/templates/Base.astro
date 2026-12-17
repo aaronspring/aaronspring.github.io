@@ -78,27 +78,29 @@ const imageUrl = new URL(image, Astro.site).href;
         }
       })();
     </script>
-    <script is:inline>
-      // Include the #anchor in the recorded path so in-page sections
-      // (e.g. /#value, /#projects) show up as distinct pages in GoatCounter.
-      window.goatcounter = {
-        path: function (p) {
-          // Click events (data-goatcounter-click) pass their own name rather
-          // than a path, and the hashchange count below already carries the
-          // hash: only a plain page path gets the #anchor appended.
-          if (!p || p.charAt(0) !== '/' || p.indexOf('#') !== -1) return p;
-          return p + location.hash;
-        },
+    <script>
+      import { countPage, track } from '@/utils/track';
+
+      // A prerendered or background tab counts once it is actually looked at.
+      const countWhenVisible = () => {
+        if (document.visibilityState !== 'visible') return;
+        document.removeEventListener('visibilitychange', countWhenVisible);
+        countPage();
       };
-      // Re-count whenever the hash changes (anchor navigation within a page).
-      addEventListener('hashchange', function () {
-        window.goatcounter.count({
-          path: location.pathname + location.search + location.hash,
-        });
-      });
+      document.addEventListener('visibilitychange', countWhenVisible);
+      countWhenVisible();
+      addEventListener('hashchange', countPage);
+
+      // auxclick covers middle clicks that open a link in a new tab.
+      const onClick = (event: MouseEvent) => {
+        const el = (event.target as Element).closest<HTMLElement>('[data-goatcounter-click]');
+        if (!el) return;
+        const { goatcounterClick, goatcounterTitle } = el.dataset;
+        track(goatcounterClick!, goatcounterTitle || el.textContent!.trim());
+      };
+      document.addEventListener('click', onClick);
+      document.addEventListener('auxclick', onClick);
     </script>
-    <script data-goatcounter="https://aaronspring.goatcounter.com/count"
-            async src="//gc.zgo.at/count.js"></script>
   </head>
   <body class='bg-slate-900 text-gray-100'>
     <Navbar />

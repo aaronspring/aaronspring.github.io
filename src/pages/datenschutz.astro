@@ -87,7 +87,7 @@ import { AppConfig } from '@/utils/AppConfig';
           <strong>kein Tracking über mehrere Websites hinweg</strong> statt.
           Erfasst werden die aufgerufene Seite, der Referrer, das ungefähre
           Herkunftsland (aus der IP-Adresse abgeleitet), Browser,
-          Betriebssystem, Sprache und Bildschirmbreite. Zusätzlich zähle ich
+          Betriebssystem und Sprache. Zusätzlich zähle ich
           einzelne Ereignisse: Klicks auf Links und Schaltflächen (z. B.
           CV-Download oder Kontakt-Links) und ob auf einer Seite bis zu
           bestimmten Abschnitten gescrollt wurde.
@@ -100,17 +100,17 @@ import { AppConfig } from '@/utils/AppConfig';
           bewahre ich auf, solange ich sie zur Auswertung benötige.
         </p>
         <p class="mt-2">
-          Das Skript wird von gc.zgo.at geladen, einer Domain von GoatCounter,
-          die über das Content-Delivery-Network BunnyCDN ausgeliefert wird;
-          dabei wird deine IP-Adresse übertragen. Die Statistikdaten liegen nach
+          Das Zählskript wird von dieser Website selbst ausgeliefert. Es sendet
+          die Daten an aaronspring.goatcounter.com; dabei wird technisch bedingt
+          auch deine IP-Adresse übertragen. Die Statistikdaten liegen nach
           Angaben des Anbieters auf Servern der Hetzner Online GmbH in
           Deutschland und Finnland. Weitere Informationen:
           <a class="text-cyan-400 hover:text-cyan-300" href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">Datenschutzhinweise von GoatCounter</a>.
         </p>
         <p class="mt-2">
-          Das Skript liest die Bildschirmbreite aus und prüft im lokalen
-          Speicher deines Browsers (localStorage), ob du die Zählung
-          abgeschaltet hast. Es speichert dort nur dann etwas, wenn du sie
+          Das Skript prüft im lokalen Speicher deines Browsers (localStorage),
+          ob du die Zählung abgeschaltet hast, damit deine Entscheidung beachtet
+          wird. Es speichert dort nur dann etwas, wenn du sie
           selbst abschaltest (siehe Abschnitt 10). Rechtsgrundlage der
           Verarbeitung ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an
           einer datensparsamen Analyse der Websitenutzung).
@@ -203,11 +203,34 @@ import { AppConfig } from '@/utils/AppConfig';
         </p>
         <p class="mt-2">
           Du kannst die Zählung durch GoatCounter in diesem Browser auch selbst
-          <a class="text-cyan-400 hover:text-cyan-300" href="/#toggle-goatcounter">ausschalten</a>.
-          Ein erneuter Klick auf den Link schaltet sie wieder ein. Die
-          Einstellung gilt nur für diesen Browser und bleibt gespeichert, bis du
-          die Websitedaten löschst.
+          aus- und wieder einschalten. Die Einstellung gilt nur für diesen
+          Browser und bleibt gespeichert, bis du die Websitedaten löschst.
         </p>
+        <div id="counter-controls" hidden>
+          <p class="mt-3 flex flex-wrap items-center gap-3">
+            <button id="counter-toggle" type="button" class="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-semibold text-slate-900 transition hover:bg-cyan-400"></button>
+            <span id="counter-status" role="status"></span>
+          </p>
+        </div>
+        <script>
+          import { isOptedOut, setOptedOut } from '@/utils/track';
+          const button = document.getElementById('counter-toggle')!;
+          const status = document.getElementById('counter-status')!;
+          const render = () => {
+            const off = isOptedOut();
+            button.textContent = off ? 'Zählung einschalten' : 'Zählung ausschalten';
+            status.textContent = off
+              ? 'Deine Besuche werden nicht gezählt.'
+              : 'Deine Besuche werden gezählt.';
+          };
+          button.addEventListener('click', () => {
+            const saved = setOptedOut(!isOptedOut());
+            render();
+            if (!saved) status.textContent = 'Dein Browser lässt das Speichern der Einstellung nicht zu.';
+          });
+          render();
+          document.getElementById('counter-controls')!.hidden = false;
+        </script>
       </section>
 
       <section>
