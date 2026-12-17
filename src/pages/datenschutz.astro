@@ -4,7 +4,7 @@ import { AppConfig } from '@/utils/AppConfig';
 ---
 
 <Base head={{ title: `Datenschutzerklärung | ${AppConfig.title}`, description: 'Datenschutzerklärung dieser Website.' }} noindex>
-  <div class="mx-auto max-w-screen-md px-3 py-6">
+  <div class="mx-auto max-w-screen-md px-3 py-6" lang="de">
     <h1 class="mb-8 text-3xl font-bold text-white">
       Datenschutzerklärung
     </h1>
@@ -60,7 +60,9 @@ import { AppConfig } from '@/utils/AppConfig';
         </ul>
         <p class="mt-2">
           Eine Zusammenführung dieser Daten mit anderen Datenquellen wird nicht
-          vorgenommen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.
+          vorgenommen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Ich habe
+          keinen Zugriff auf diese Logfiles; wie lange sie gespeichert werden,
+          legt GitHub fest.
         </p>
       </section>
 
@@ -81,24 +83,37 @@ import { AppConfig } from '@/utils/AppConfig';
           (Anbieter: Martin Tournoij / GoatCounter, <a class="text-cyan-400 hover:text-cyan-300" href="https://www.goatcounter.com" target="_blank" rel="noopener noreferrer">goatcounter.com</a>).
         </p>
         <p class="mt-2">
-          GoatCounter <strong>setzt keine Cookies</strong> und speichert keine
-          personenbezogenen Daten dauerhaft. Es findet <strong>kein
-          Tracking über mehrere Websites hinweg</strong> statt. Zur Zählung
-          eindeutiger Besuche wird die IP-Adresse ausschließlich temporär und in
-          Verbindung mit dem User-Agent zur Bildung eines nicht rückführbaren
-          Hashwertes verwendet; dieser wird nach spätestens acht Stunden
-          verworfen. Es werden lediglich aggregierte Kennzahlen wie aufgerufene
-          Seiten, Referrer, ungefähres Herkunftsland, Browser und Gerätetyp
-          erfasst. Zusätzlich werden einzelne Klicks auf Links ohne
-          Personenbezug gezählt (z. B. CV-Download, Kontakt-Links wie E-Mail,
-          LinkedIn und GitHub).
+          GoatCounter <strong>setzt keine Cookies</strong>, und es findet
+          <strong>kein Tracking über mehrere Websites hinweg</strong> statt.
+          Erfasst werden die aufgerufene Seite, der Referrer, das ungefähre
+          Herkunftsland (aus der IP-Adresse abgeleitet), Browser,
+          Betriebssystem, Sprache und Bildschirmbreite. Zusätzlich zähle ich
+          einzelne Ereignisse: Klicks auf Links und Schaltflächen (z. B.
+          CV-Download oder Kontakt-Links) und ob auf einer Seite bis zu
+          bestimmten Abschnitten gescrollt wurde.
         </p>
         <p class="mt-2">
-          Da GoatCounter keine Cookies verwendet und keine dem Endgerät
-          zuzuordnenden Informationen speichert oder ausliest, ist keine
-          Einwilligung nach § 25 TDDDG erforderlich. Rechtsgrundlage der
+          Um wiederholte Aufrufe zu erkennen, hält GoatCounter IP-Adresse und
+          User-Agent für höchstens acht Stunden im Arbeitsspeicher und ordnet
+          sie einer zufälligen Kennung zu. IP-Adresse und vollständiger
+          User-Agent werden nicht in der Datenbank gespeichert. Die Statistiken
+          bewahre ich auf, solange ich sie zur Auswertung benötige.
+        </p>
+        <p class="mt-2">
+          Das Skript wird von gc.zgo.at geladen, einer Domain von GoatCounter,
+          die über das Content-Delivery-Network BunnyCDN ausgeliefert wird;
+          dabei wird deine IP-Adresse übertragen. Die Statistikdaten liegen nach
+          Angaben des Anbieters auf Servern der Hetzner Online GmbH in
+          Deutschland und Finnland. Weitere Informationen:
+          <a class="text-cyan-400 hover:text-cyan-300" href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">Datenschutzhinweise von GoatCounter</a>.
+        </p>
+        <p class="mt-2">
+          Das Skript liest die Bildschirmbreite aus und prüft im lokalen
+          Speicher deines Browsers (localStorage), ob du die Zählung
+          abgeschaltet hast. Es speichert dort nur dann etwas, wenn du sie
+          selbst abschaltest (siehe Abschnitt 10). Rechtsgrundlage der
           Verarbeitung ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an
-          einer datenschutzfreundlichen Analyse der Websitenutzung).
+          einer datensparsamen Analyse der Websitenutzung).
         </p>
       </section>
 
@@ -114,19 +129,54 @@ import { AppConfig } from '@/utils/AppConfig';
         </p>
       </section>
 
-      <section>
-        <h2 class="mb-2 text-lg font-semibold text-gray-100">7. Externe Links</h2>
+      <section id="eingebettete-inhalte">
+        <h2 class="mb-2 text-lg font-semibold text-gray-100">7. Externe Links und eingebettete Inhalte</h2>
         <p>
           Diese Website enthält Links zu externen Diensten (u. a. GitHub,
           LinkedIn, Earthmover). Beim Anklicken solcher Links gelangst du auf
           Seiten Dritter, für deren Datenverarbeitung die jeweiligen Anbieter
-          verantwortlich sind. Es werden keine Inhalte dieser Dienste
+          verantwortlich sind. Inhalte dieser Dienste werden grundsätzlich nicht
           automatisch nachgeladen oder eingebettet.
+        </p>
+        <p class="mt-2">
+          Auf der Seite
+          <a class="text-cyan-400 hover:text-cyan-300" href="/proposal-nowcasting/">/proposal-nowcasting/</a>
+          kannst du eine interaktive Demo-Karte von Earthmover (Earthmover PBC,
+          USA) laden. Zunächst siehst du nur ein Vorschaubild, das von dieser
+          Website stammt. Erst wenn du auf „Load interactive map“ klickst,
+          werden deine IP-Adresse und technische Browserdaten an Earthmover,
+          dessen Hosting-Anbieter Vercel Inc. (USA) und CARTO (CartoDB Inc.,
+          USA; Hintergrundkarte) übertragen.
+        </p>
+        <p class="mt-2">
+          Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO),
+          für die Übermittlung in die USA deine ausdrückliche Einwilligung nach
+          Art. 49 Abs. 1 lit. a DSGVO. In den USA besteht möglicherweise kein
+          der EU gleichwertiges Datenschutzniveau; insbesondere können Behörden
+          auf Daten zugreifen, ohne dass dir wirksame Rechtsbehelfe zustehen.
+          Deine Einwilligung wird nicht gespeichert und gilt nur für den
+          aktuellen Seitenaufruf. Du kannst sie jederzeit mit Wirkung für die
+          Zukunft widerrufen, indem du die Seite neu lädst oder verlässt. Wie
+          lange die Anbieter Daten speichern, legen sie selbst fest:
+          <a class="text-cyan-400 hover:text-cyan-300" href="https://vercel.com/legal/privacy-notice" target="_blank" rel="noopener noreferrer">Vercel</a>,
+          <a class="text-cyan-400 hover:text-cyan-300" href="https://carto.com/privacy" target="_blank" rel="noopener noreferrer">CARTO</a>,
+          <a class="text-cyan-400 hover:text-cyan-300" href="https://www.earthmover.io/privacy-policy" target="_blank" rel="noopener noreferrer">Earthmover</a>.
         </p>
       </section>
 
       <section>
-        <h2 class="mb-2 text-lg font-semibold text-gray-100">8. Deine Rechte</h2>
+        <h2 class="mb-2 text-lg font-semibold text-gray-100">8. Helles und dunkles Design</h2>
+        <p>
+          Wenn du über den Schalter in der Navigation zwischen hellem und
+          dunklem Design wechselst, speichert dein Browser diese Auswahl im
+          localStorage. Sie wird nicht übertragen und bleibt gespeichert, bis du
+          die Websitedaten in deinem Browser löschst. Die Speicherung ist für die
+          von dir gewünschte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
+        </p>
+      </section>
+
+      <section>
+        <h2 class="mb-2 text-lg font-semibold text-gray-100">9. Deine Rechte</h2>
         <p>Dir stehen als betroffene Person folgende Rechte zu:</p>
         <ul class="mt-3 list-disc space-y-1 pl-5">
           <li>Recht auf Auskunft (Art. 15 DSGVO)</li>
@@ -134,7 +184,7 @@ import { AppConfig } from '@/utils/AppConfig';
           <li>Recht auf Löschung (Art. 17 DSGVO)</li>
           <li>Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
           <li>Recht auf Datenübertragbarkeit (Art. 20 DSGVO)</li>
-          <li>Widerspruchsrecht gegen die Verarbeitung (Art. 21 DSGVO)</li>
+          <li>Widerruf erteilter Einwilligungen mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)</li>
         </ul>
         <p class="mt-2">
           Zur Ausübung dieser Rechte genügt eine formlose Mitteilung an die oben
@@ -142,8 +192,26 @@ import { AppConfig } from '@/utils/AppConfig';
         </p>
       </section>
 
+      <section class="rounded-lg border border-slate-700 p-4">
+        <h2 class="mb-2 text-lg font-semibold text-gray-100">10. Widerspruchsrecht (Art. 21 DSGVO)</h2>
+        <p>
+          <strong>Soweit ich Daten auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO
+          verarbeite, hast du das Recht, aus Gründen, die sich aus deiner
+          besonderen Situation ergeben, jederzeit Widerspruch gegen diese
+          Verarbeitung einzulegen.</strong> Eine formlose E-Mail an die oben
+          genannte Adresse genügt.
+        </p>
+        <p class="mt-2">
+          Du kannst die Zählung durch GoatCounter in diesem Browser auch selbst
+          <a class="text-cyan-400 hover:text-cyan-300" href="/#toggle-goatcounter">ausschalten</a>.
+          Ein erneuter Klick auf den Link schaltet sie wieder ein. Die
+          Einstellung gilt nur für diesen Browser und bleibt gespeichert, bis du
+          die Websitedaten löschst.
+        </p>
+      </section>
+
       <section>
-        <h2 class="mb-2 text-lg font-semibold text-gray-100">9. Beschwerderecht bei der Aufsichtsbehörde</h2>
+        <h2 class="mb-2 text-lg font-semibold text-gray-100">11. Beschwerderecht bei der Aufsichtsbehörde</h2>
         <p>
           Unbeschadet anderer Rechtsbehelfe steht dir ein Beschwerderecht bei
           einer Datenschutz-Aufsichtsbehörde zu, wenn du der Ansicht bist, dass
@@ -153,7 +221,7 @@ import { AppConfig } from '@/utils/AppConfig';
       </section>
 
       <section>
-        <h2 class="mb-2 text-lg font-semibold text-gray-100">10. Aktualität</h2>
+        <h2 class="mb-2 text-lg font-semibold text-gray-100">12. Aktualität</h2>
         <p>
           Diese Datenschutzerklärung wird bei Bedarf angepasst, um sie an
           geänderte Rechtslage oder Änderungen der Website anzupassen.
