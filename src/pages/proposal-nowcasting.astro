@@ -110,21 +110,27 @@ const service = {
 
     <section class="mt-10">
       <!-- The dashboard lays out at a fixed 1920x1080; show only its map panel (x 24-1356, y 100-928). -->
-      <div id="nowcast-crop" class="relative mt-4 overflow-hidden rounded-lg border border-slate-700" style="aspect-ratio: 1332 / 828;">
-        {/* Third-party map: loads only after a click, as described in section 7 of /datenschutz/. */}
-        <template id="nowcast-map">
-          <iframe
-            src="https://nvidia-gtc-berlin-2026.earthmover.io/?variable=true_color"
-            title="StormscopeEU nowcast demo viewer"
-            width="1920"
-            height="1080"
-            class="absolute left-0 top-0 origin-top-left border-0"
-            style="width: 1920px; height: 1080px; transform: scale(var(--s, 0.5)) translate(-24px, -100px);"
-          ></iframe>
-        </template>
-        <img src="/assets/images/nowcast-demo-preview.webp" alt="Preview of the StormscopeEU nowcast demo map over Europe" width="1332" height="828" loading="lazy" class="h-full w-full object-cover" />
-        <div class="absolute inset-0 flex items-center justify-center p-2" style="background: rgb(0 0 0 / 0.35);">
-          <div class="max-w-md rounded-lg p-3 text-center text-xs sm:p-4 sm:text-sm" style="background: rgb(15 23 42 / 0.95); color: #e2e8f0;">
+      <div class="relative mt-4">
+        <div id="nowcast-crop" class="relative overflow-hidden rounded-lg border border-slate-700" style="aspect-ratio: 1332 / 828;">
+          {/* Third-party map: loads only after a click, as described in section 7 of /datenschutz/. */}
+          <template id="nowcast-map">
+            <iframe
+              src="https://nvidia-gtc-berlin-2026.earthmover.io/?variable=true_color"
+              title="StormscopeEU nowcast demo viewer"
+              width="1920"
+              height="1080"
+              class="absolute left-0 top-0 origin-top-left border-0"
+              style="width: 1920px; height: 1080px; transform: scale(var(--s, 0.5)) translate(-24px, -100px);"
+            ></iframe>
+          </template>
+          {/* Plays once in under 5 seconds, so it needs no pause control; reduced motion gets the still. */}
+          <picture>
+            <source srcset="/assets/images/nowcast-demo-preview.webp" media="(prefers-reduced-motion: reduce)" />
+            <img src="/assets/images/nowcast-demo-animation.webp" alt="Preview of the StormscopeEU nowcast demo map over Europe" width="1332" height="828" loading="lazy" class="h-full w-full object-cover" />
+          </picture>
+        </div>
+        <div class="mt-2 flex justify-center sm:absolute sm:inset-x-4 sm:bottom-4 sm:mt-0" id="nowcast-consent">
+          <div class="w-full rounded-lg p-3 text-center text-xs sm:max-w-2xl" style="background: rgb(15 23 42 / 0.95); color: #e2e8f0;">
             <button id="nowcast-load" type="button" class="rounded-lg px-4 py-2 font-semibold" style="background: #22d3ee; color: #0f172a;" data-goatcounter-click="proposal-map-load" data-goatcounter-title="Proposal: Loaded demo map">Load interactive map</button>
             <p class="mt-2">
               By clicking you agree that your IP address and browser data go to Earthmover, Vercel and CARTO, also in the USA, where data protection may be weaker than in the EU.
@@ -144,6 +150,7 @@ const service = {
         document.getElementById('nowcast-load')?.addEventListener('click', () => {
           const map = document.getElementById('nowcast-map') as HTMLTemplateElement;
           crop?.replaceChildren(map.content.cloneNode(true));
+          document.getElementById('nowcast-consent')?.remove();
           crop?.querySelector('iframe')?.focus();
         });
         trackSeen('costs', 'proposal-read-to-costs', 'Proposal: Scrolled to costs');
