@@ -14,6 +14,7 @@ export type TagKindValue = (typeof TagKind)[keyof typeof TagKind];
 const tagKinds: Record<string, TagKindValue> = {
   // Domains
   Weather: TagKind.DOMAIN,
+  ERA5: TagKind.DOMAIN,
   Energy: TagKind.DOMAIN,
   'Ad Tech': TagKind.DOMAIN,
   Recruiting: TagKind.DOMAIN,
@@ -39,6 +40,10 @@ const tagKinds: Record<string, TagKindValue> = {
   Scala: TagKind.TOOL,
   'Claude Code': TagKind.TOOL,
   'Claude Routines': TagKind.TOOL,
+  xarray: TagKind.TOOL,
+  Dask: TagKind.TOOL,
+  NetCDF: TagKind.TOOL,
+  GRIB: TagKind.TOOL,
   Zarr: TagKind.TOOL,
   Icechunk: TagKind.TOOL,
   Arraylake: TagKind.TOOL,

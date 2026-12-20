@@ -2,7 +2,7 @@ export const AppConfig = {
   site_name: 'Aaron Spring',
   title: 'Aaron Spring',
   description:
-    'I help weather & climate startups turn terabytes of forecast data into fast, affordable cloud data products. Freelance geospatial cloud data engineer in Hamburg, also working on AI and ML systems.',
+    'Freelance geospatial cloud data engineer, remote worldwide: ERA5, NWP and AI weather prediction data as cloud-native Zarr and Icechunk with xarray and Dask. I help weather & climate startups build fast, low-latency data products.',
   author: 'Aaron Spring',
   job_title: 'Freelance Geospatial Cloud Data Engineer',
   same_as: [

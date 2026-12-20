@@ -1,12 +1,13 @@
 ---
 import { CTA } from '@/partials/CTA';
 import { Hero } from '@/partials/Hero';
+import { Stack } from '@/partials/Stack';
 import { ProjectList } from '@/partials/ProjectList';
 import { ValueProp } from '@/partials/ValueProp';
 import Base from '@/templates/Base.astro';
 import { AppConfig } from '@/utils/AppConfig';
 
-const title = `${AppConfig.title} | ${AppConfig.job_title}`;
+const title = `${AppConfig.title} | ${AppConfig.job_title}: ERA5, xarray, Zarr`;
 const { description } = AppConfig;
 
 const person = {
@@ -24,10 +25,20 @@ const person = {
   sameAs: AppConfig.same_as,
   knowsAbout: [
     'Geospatial data engineering',
+    'Cloud-native geospatial data',
+    'Low-latency data pipelines',
     'Weather data',
     'Climate data',
+    'ERA5',
+    'Numerical weather prediction (NWP)',
+    'AI weather prediction (AIWP)',
+    'xarray',
+    'Dask',
+    'Zax',
     'Zarr',
     'Icechunk',
+    'NetCDF',
+    'GRIB',
     'Cloud cost optimization',
     'Climate reanalysis',
     'Machine learning',
@@ -50,6 +61,9 @@ const profilePage = {
   <Hero />
   <div id="value">
     <ValueProp />
+  </div>
+  <div id="stack">
+    <Stack />
   </div>
   <div id="projects">
     <ProjectList />
