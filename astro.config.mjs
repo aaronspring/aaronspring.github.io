@@ -20,7 +20,7 @@ export default defineConfig({
       // noindex pages stay out of the sitemap too.
       filter: (page) => !/\/(impressum|datenschutz)\/$/.test(page),
       // Project sites deployed from their own repos; keep in sync with the
-      // site map in the aaronspring/aaronspring README.
+      // site maps in this README and the aaronspring/aaronspring README.
       customPages: [
         'https://aaronspring.github.io/wasserstandvorhersage_overwerder/',
         'https://aaronspring.github.io/zu-fuss-zu-kita-und-schule/',
